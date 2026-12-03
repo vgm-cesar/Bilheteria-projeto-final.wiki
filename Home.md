@@ -10,5 +10,6 @@ Bem-vindo à wiki do time da Bilheteria. Aqui ficam as regras de negócio, as de
 - [Compra](Compra)
 - [Cupons](Cupons)
 - [Cancelamento e reembolso](Cancelamento-e-reembolso)
+- [Dados de teste](Dados-de-teste)
 - [Histórico de mudanças](Historico-de-mudancas)
 - [Decisões em aberto](Decisoes-em-aberto)
